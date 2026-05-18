@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logout</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#eef1f5;
+    }
+
+    .logout-box{
+      background:white;
+      padding:50px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 4px 15px rgba(0,0,0,0.2);
+      width:400px;
+    }
+
+    .logout-box i{
+      font-size:70px;
+      color:#0d3b66;
+      margin-bottom:20px;
+    }
+
+    .logout-box h1{
+      margin-bottom:15px;
+      color:#0d3b66;
+    }
+
+    .logout-box p{
+      margin-bottom:30px;
+      color:gray;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 25px;
+      background:#0d3b66;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    .btn:hover{
+      background:#145da0;
+    }
+    .logout-btn{
+  width:100%;
+  color:white !important;
+  text-decoration:none;
+  font-size:22px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px;
+  border-radius:10px;
+  transition:0.3s;
+  background:#ff3b3b !important;
+  font-weight:bold;
+}
+
+.logout-btn:hover{
+  background:#ff6b6b !important;
+}
+
+  </style>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+  <div class="logout-box">
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <h1>Logged Out Successfully</h1>
+
+    <p>You have been securely logged out.</p>
+
+    <a href="login.html" class="btn">
+      Login Again
+    </a>
+
+  </div>
+
+</body>
+</html>
